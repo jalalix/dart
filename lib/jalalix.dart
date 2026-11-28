@@ -1,6 +1,6 @@
 // JalaliX - Jalali (Persian / Shamsi) calendar for Dart.
 ///
-// Algorithm matches `@jalalix/typescript@0.9.0`: base date 1348/10/11
+// Algorithm matches `@jalalix/typescript@0.9.1`: base date 1348/10/11
 // (= 1970-01-01), leapYearDivision = 0.24219858156.
 library jalalix;
 
